@@ -1,0 +1,13 @@
+# Entorno virtual
+Venv/
+venv/
+
+# Base de datos SQLite (archivo generado localmente)
+tienda.db
+
+# Cachés de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
